@@ -13,7 +13,7 @@ library are checked out, who has them, and what is overdue.
 - Check books out to members and return them
 - See which books are overdue and what late fees are owed
 - Library statistics
-- A JSON API (see the [API reference](docs/api.md))
+- A JSON API (see the [API reference](docs/API.md))
 
 ## Library rules
 
@@ -22,19 +22,19 @@ library are checked out, who has them, and what is overdue.
 - A book is overdue the day after its due date.
 - Late fee: $0.25 per day, capped at $5.00 per book.
 
-## Instalation
+## Installation
 
 You need Python 3.9 or newer.
 
 ```bash
-git clone https://github.com/<your-username>/little-library.git
-cd little-library
+git clone https://github.com/<your-username>/little-library-workshop.git
+cd little-library-workshop
 
 python -m venv venv
 source venv/bin/activate        # macOS / Linux
 venv\Scripts\activate           # Windows (Command Prompt)
 
-pip install -r requirements
+pip install -r requirements.txt
 ```
 
 ## Run the app
@@ -43,7 +43,7 @@ pip install -r requirements
 python run.py
 ```
 
-Then open <http://localhost:5000> in your browser. Press `Ctrl+C` to stop the server.
+Then open <http://localhost:5001> in your browser. Press `Ctrl+C` to stop the server.
 
 ## Checking your changes
 
